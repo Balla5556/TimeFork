@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.timefork/
+.venv/
+.pytest_cache/
